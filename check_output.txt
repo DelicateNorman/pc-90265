@@ -1,0 +1,6 @@
+108 exact direct vs angular projections; opposite sign rejected in 108
+translation projection {} first-mode range checks 9
+quadratic input, result divided by r^2: {(0, -1): 1, (0, -2): Fraction(-1, 1), (1, -2): Fraction(1, 1)}
+78 centered leading terms; missing correction detected 12 times
+36 Cartesian angle checks, max scaled error below 1e-10
+PASS
